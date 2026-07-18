@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# VS Code
+.vscode/
+
+# Environment
+.env
+.venv/
+venv/
+
+# Zip
+*.zip
+
+# Backup
+ver*

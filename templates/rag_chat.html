@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG 채팅창</title>
+    <link rel="stylesheet" href="{{ url_for('static', path='css/chat.css') }}">
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+</head>
+<body>
+
+<div class="chat-container">
+    <div class="chat-header">RAG AI 어시스턴트</div>
+    <div class="chat-box" id="chatBox">
+        <div class="message bot">안녕하세요! 궁금한 것을 물어보세요.</div>
+    </div>
+    <div class="input-area">
+        <input type="text" id="userInput" placeholder="메시지를 입력하세요..." autocomplete="off">
+        <button id="sendBtn">전송</button>
+    </div>
+</div>
+
+<script src="{{ url_for('static', path='js/chat.js') }}"></script>
+
+</body>
+</html>
